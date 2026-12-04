@@ -80,6 +80,7 @@ const config = {
             label: 'Manual',
           },
           {to: '/blog', label: 'Blog', position: 'left'},
+          {to: '/equipa', label: 'Equipa', position: 'left'},
           {
             href: 'https://github.com/laurindolila/standauto',
             label: 'Código da aplicação',

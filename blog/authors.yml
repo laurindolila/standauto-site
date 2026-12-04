@@ -1,25 +1,24 @@
-yangshun:
-  name: Yangshun Tay
-  title: Ex-Meta Staff Engineer, Co-founder GreatFrontEnd
-  url: https://linkedin.com/in/yangshun
-  image_url: https://github.com/yangshun.png
-  page: true
+# Autores do blog do StandAuto
+marcio:
+  name: Marcio Galamba
+  title: Programador — estrutura base, edição, pesquisa e validação
+  url: https://github.com/MarcioGalamba
+  image_url: https://github.com/MarcioGalamba.png
   socials:
-    x: yangshunz
-    linkedin: yangshun
-    github: yangshun
-    newsletter: https://www.greatfrontend.com
+    github: MarcioGalamba
 
-slorber:
-  name: Sébastien Lorber
-  title: Docusaurus maintainer
-  url: https://sebastienlorber.com
-  image_url: https://github.com/slorber.png
-  page:
-    # customize the url of the author page at /blog/authors/<permalink>
-    permalink: '/all-sebastien-lorber-articles'
+david:
+  name: David Silva
+  title: Programador — listagem de viaturas e testes unitários
+  url: https://github.com/davidsilvaa099
+  image_url: https://github.com/davidsilvaa099.png
   socials:
-    x: sebastienlorber
-    linkedin: sebastienlorber
-    github: slorber
-    newsletter: https://thisweekinreact.com
+    github: davidsilvaa099
+
+laurindo:
+  name: Laurindo Lila
+  title: Gestor do repositório — registo, eliminação, venda e releases
+  url: https://github.com/laurindolila
+  image_url: https://github.com/laurindolila.png
+  socials:
+    github: laurindolila

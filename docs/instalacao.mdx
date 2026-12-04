@@ -1,0 +1,61 @@
+---
+sidebar_position: 2
+title: Instalação
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# ⚙️ Instalação
+
+## Requisitos
+
+- **Python 3.10** ou superior
+- **Git** (para descarregar o código)
+- Não são precisas bibliotecas externas
+
+:::tip Verificar a versão do Python
+Abra um terminal e escreva `python --version`. Deve aparecer `Python 3.10` ou superior.
+:::
+
+## Descarregar e executar
+
+<Tabs>
+  <TabItem value="windows" label="Windows" default>
+
+```bash title="Git Bash ou PowerShell"
+git clone https://github.com/laurindolila/standauto.git
+cd standauto
+python main.py
+```
+
+  </TabItem>
+  <TabItem value="linux" label="Linux / macOS">
+
+```bash title="Terminal"
+git clone https://github.com/laurindolila/standauto.git
+cd standauto
+python3 main.py
+```
+
+  </TabItem>
+</Tabs>
+
+Se tudo correr bem, vai ver o menu principal:
+
+```text
+==============================
+          STANDAUTO
+==============================
+ 1 - Registar viatura
+ 2 - Listar viaturas
+ 3 - Editar viatura
+ 4 - Eliminar viatura
+ 5 - Pesquisar viatura
+ 6 - Vender viatura
+ 0 - Sair
+```
+
+:::note Onde ficam os dados?
+As viaturas são guardadas automaticamente no ficheiro `viaturas.json`, na pasta da aplicação.
+:::
