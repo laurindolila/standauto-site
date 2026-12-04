@@ -1,43 +1,38 @@
-# Website
+# 🌐 StandAuto — Site
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Site de apresentação da aplicação **[StandAuto](https://github.com/laurindolila/standauto)**, feito com [Docusaurus](https://docusaurus.io/).
 
-## Installation
+🔗 **Site publicado:** https://laurindolila.github.io/standauto-site/
+
+## Conteúdo do site
+| Secção | Pasta |
+|--------|-------|
+| Página inicial | `src/pages/index.js` |
+| Manual do utilizador | `docs/` |
+| Blog | `blog/` |
+| Página da equipa | `src/pages/equipa.md` |
+| Configuração | `docusaurus.config.js` |
+
+## Executar localmente
+Requisitos: **Node.js 24+**
 
 ```bash
 npm install
-```
-
-**Note**: feel free to use the package manager of your choice.
-
-## Local Development
-
-```bash
 npm run start
 ```
+Abrir http://localhost:3000/standauto-site/
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
+## Publicar no GitHub Pages
 ```bash
-npm run build
+GIT_USER=laurindolila npm run deploy
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+## Fluxo de trabalho
+`main` (versões publicadas) · `develop` (integração) · `feature/*` (uma tarefa por ramo, integrada por Pull Request) · `release/*`
 
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true npm run deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+## Grupo
+| Número | Nome |
+|--------|------|
+| 94101 | Marcio Galamba |
+| 94103 | David Silva |
+| 94193 | Laurindo Lila |
