@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkstandauto_site=self.webpackChunkstandauto_site||[]).push([["220"],{1912(t){t.exports=JSON.parse('{"blogBasePath":"/standauto-site/blog","blogTitle":"Blog","authorsListPath":"/standauto-site/blog/authors"}')}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkstandauto_site=self.webpackChunkstandauto_site||[]).push([["837"],{1578(t){t.exports=JSON.parse('{"metadata":{"permalink":"/standauto-site/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":2,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

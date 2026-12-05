@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>StandAuto Blog</title>
+        <link>https://laurindolila.github.io/standauto-site/blog</link>
+        <description>StandAuto Blog</description>
+        <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>pt-PT</language>
+        <item>
+            <title><![CDATA[StandAuto 1.0 já está disponível!]]></title>
+            <link>https://laurindolila.github.io/standauto-site/blog/lancamento-v1</link>
+            <guid>https://laurindolila.github.io/standauto-site/blog/lancamento-v1</guid>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Hoje lançamos oficialmente a versão 1.0 do StandAuto, a aplicação de consola para gerir o seu stand de automóveis. 🎉]]></description>
+            <content:encoded><![CDATA[<p>Hoje lançamos oficialmente a <strong>versão 1.0</strong> do StandAuto, a aplicação de consola para gerir o seu stand de automóveis. 🎉</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="o-que-traz-a-versão-10">O que traz a versão 1.0<a href="https://laurindolila.github.io/standauto-site/blog/lancamento-v1#o-que-traz-a-vers%C3%A3o-10" class="hash-link" aria-label="Link direto para O que traz a versão 1.0" title="Link direto para O que traz a versão 1.0" translate="no">​</a></h2>
+<table><thead><tr><th>Funcionalidade</th><th style="text-align:center">Opção do menu</th></tr></thead><tbody><tr><td>Registar viaturas</td><td style="text-align:center">1</td></tr><tr><td>Listar o stock</td><td style="text-align:center">2</td></tr><tr><td>Editar dados</td><td style="text-align:center">3</td></tr><tr><td>Eliminar registos</td><td style="text-align:center">4</td></tr><tr><td>Pesquisar por matrícula, marca ou modelo</td><td style="text-align:center">5</td></tr><tr><td>Vender viaturas</td><td style="text-align:center">6</td></tr></tbody></table>
+<p>Todos os dados introduzidos são <strong>validados</strong> e guardados automaticamente em <code>viaturas.json</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="experimente-já">Experimente já<a href="https://laurindolila.github.io/standauto-site/blog/lancamento-v1#experimente-j%C3%A1" class="hash-link" aria-label="Link direto para Experimente já" title="Link direto para Experimente já" translate="no">​</a></h2>
+<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token function" style="color:#d73a49">git</span><span class="token plain"> clone https://github.com/laurindolila/standauto.git</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"></span><span class="token builtin class-name">cd</span><span class="token plain"> standauto</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">python main.py</span><br></div></code></pre></div></div>
+<p>:::tip Novo na aplicação?
+Comece pelo <a class="" href="https://laurindolila.github.io/standauto-site/docs/intro">manual do utilizador</a>.
+:::</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="e-a-seguir">E a seguir?<a href="https://laurindolila.github.io/standauto-site/blog/lancamento-v1#e-a-seguir" class="hash-link" aria-label="Link direto para E a seguir?" title="Link direto para E a seguir?" translate="no">​</a></h2>
+<p>A versão <strong>1.0.1</strong> já corrigiu pequenos detalhes. Algumas ideias que ficaram no <em>Product Backlog</em> para versões futuras:</p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Registo de clientes</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Histórico de vendas</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Estatísticas para o gerente</li>
+</ul>
+<p>Obrigado a toda a equipa! 🚗💨</p>]]></content:encoded>
+            <category>StandAuto</category>
+            <category>Lançamento</category>
+        </item>
+        <item>
+            <title><![CDATA[Bem-vindos ao blog do StandAuto]]></title>
+            <link>https://laurindolila.github.io/standauto-site/blog/bem-vindos</link>
+            <guid>https://laurindolila.github.io/standauto-site/blog/bem-vindos</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Bem-vindos ao blog do StandAuto! Aqui vamos partilhar as novidades da aplicação e contar como foi desenvolvê-la em equipa.]]></description>
+            <content:encoded><![CDATA[<p>Bem-vindos ao blog do <strong>StandAuto</strong>! Aqui vamos partilhar as novidades da aplicação e contar como foi desenvolvê-la em equipa.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="porquê-um-stand-de-automóveis">Porquê um stand de automóveis?<a href="https://laurindolila.github.io/standauto-site/blog/bem-vindos#porqu%C3%AA-um-stand-de-autom%C3%B3veis" class="hash-link" aria-label="Link direto para Porquê um stand de automóveis?" title="Link direto para Porquê um stand de automóveis?" translate="no">​</a></h2>
+<p>Escolhemos este tema porque é fácil de perceber por qualquer pessoa: um stand tem carros, os carros são <strong>registados</strong>, <strong>consultados</strong>, <strong>editados</strong>, <strong>vendidos</strong> ou <strong>eliminados</strong>. É o exemplo perfeito de uma aplicação CRUD.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="o-que-vem-a-seguir">O que vem a seguir<a href="https://laurindolila.github.io/standauto-site/blog/bem-vindos#o-que-vem-a-seguir" class="hash-link" aria-label="Link direto para O que vem a seguir" title="Link direto para O que vem a seguir" translate="no">​</a></h2>
+<ul>
+<li class="">O lançamento oficial da versão <strong>1.0</strong></li>
+<li class="">Dicas de utilização da aplicação</li>
+<li class="">Os bastidores do trabalho com Git e GitHub</li>
+</ul>
+<p>Até breve! 🚗</p>]]></content:encoded>
+            <category>StandAuto</category>
+            <category>Equipa</category>
+        </item>
+    </channel>
+</rss>
